@@ -1,4 +1,4 @@
-# nextgen-be
+# nextgen-backend
 Next Generation Backend
 
 # Next-Generation Backend System Architecture
